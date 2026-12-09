@@ -38,6 +38,10 @@ public:
     void showpublicStudent()
     {
         cout << "Show() in public Section in Student class" << endl;
+        showprotectedStudent();
+        showprivateStudent();
+        showpublicPerson();
+        showprotectedPerson();
     }
 };
 int main()
